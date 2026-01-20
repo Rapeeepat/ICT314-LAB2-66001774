@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="gallary.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+    <div class="container">
+        <a href="#" class="navbar-brand">Rapeepat Sapsom</a>
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar1">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbar1">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a href="#" class="nav-link">หน้าแรก</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">บริการ</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">เกี่ยวกับเรา</a></li>
+                <li class="nav-item">
+                    <a class="nav-link" data-bs-toggle="modal" data-bs-target="#myModal">ติดต่อเรา</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Images -->
+<div class="container my-5">
+    <div class="row g-4 justify-content-center">
+
+        <div class="col-md-4 text-center overflow-hidden">
+            <img src="https://api2.krua.co/wp-content/uploads/2024/07/RB0605_ImageBanner_1140x507.jpg"
+                 class="custom-img" alt="img1">
+        </div>
+
+        <div class="col-md-4 text-center overflow-hidden">
+            <img src="https://s359.kapook.com/pagebuilder/13d3e5f0-bced-4d5b-a31a-23ec809ad920.jpg"
+                 class="custom-img" alt="img2">
+        </div>
+
+        <div class="col-md-4 text-center overflow-hidden">
+            <img src="https://www.finallymebakery.com/wp-content/uploads/2024/06/%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%B9%E0%B8%82%E0%B8%99%E0%B8%A1%E0%B8%9B%E0%B8%B1%E0%B8%87%E0%B9%84%E0%B8%AA%E0%B9%89%E0%B8%84%E0%B8%B2%E0%B8%A7-%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%81%E0%B8%82%E0%B8%99%E0%B8%A1%E0%B8%9B%E0%B8%B1%E0%B8%87%E0%B8%A2%E0%B8%AD%E0%B8%94%E0%B8%99%E0%B8%B4%E0%B8%A2%E0%B8%A1%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%8A%E0%B8%B8%E0%B8%94%E0%B9%80%E0%B8%9A%E0%B8%A3%E0%B8%81%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%A8%E0%B8%9E.jpg"
+                 class="custom-img" alt="img3">
+        </div>
+
+    </div>
+</div>
+
+<!-- Modal -->
+<div class="modal fade" id="myModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">ติดต่อเรา</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+                <form>
+                    <div class="mb-3">
+                        <label>Email</label>
+                        <input type="email" class="form-control">
+                    </div>
+
+                    <div class="mb-3">
+                        <label>Name</label>
+                        <input type="text" class="form-control">
+                    </div>
+
+                    <div class="mb-3">
+                        <label>เรื่องที่จะติดต่อ</label>
+                        <input type="text" class="form-control">
+                    </div>
+
+                    <div class="mb-3">
+                        <label>รายละเอียด</label>
+                        <textarea class="form-control" rows="5"></textarea>
+                    </div>
+                </form>
+            </div>
+
+            <div class="modal-footer">
+                <button class="btn btn-danger" data-bs-dismiss="modal">ยกเลิก</button>
+                <button class="btn btn-success">ส่งข้อมูล</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

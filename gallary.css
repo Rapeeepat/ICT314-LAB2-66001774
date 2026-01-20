@@ -1,0 +1,33 @@
+/* style.css */
+.custom-img {
+    width: 500px;
+    height: 500px;
+    margin: auto;
+    border-radius: 20px;
+    object-fit: cover;
+    opacity: 0.5;
+    transition: transform 0.8s, opacity 0.8s;
+    display: block;
+}
+
+.custom-img:hover {
+    opacity: 1;
+    transform: scale(1.2);
+    border: 1px solid white;
+}
+
+
+.navbar-custom {
+    background-color: #b28a56; 
+    padding-top: 2px !important; 
+    padding-bottom: 2px !important; 
+    border-bottom: 1px solid #b28a56;
+}
+
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-link {
+    color: #b28a56; 
+    font-size: 0.9rem; 
+    padding-top: 5px !important;
+    padding-bottom: 5px !important;
+}
